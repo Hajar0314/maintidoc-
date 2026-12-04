@@ -65,7 +65,7 @@ curl -X POST http://localhost:8000/search -H "X-Utilisateur: tech_01" \
 | Base vectorielle | Qdrant 1.20 (serveur), qdrant-client 1.20 | Apache 2.0 | 2 collections : `maintidoc_texte`, `maintidoc_images` |
 | API / interface | FastAPI / Streamlit | MIT / Apache 2.0 | |
 
-**Temps d'indexation du corpus** (149 fichiers) : *à compléter* avec les valeurs de
+**Temps d'indexation du corpus** (149 fichiers, 2 098 éléments), mesuré sur l'ordinateur portable de l'équipe, en CPU seul : extraction et OCR 930 s, index texte BGE-M3 3 246 s (1 524 points), index images `mclip` 122 s (810 points), soit environ 72 minutes au total. Valeurs issues de `data/mesures_ingestion.json`.
 `data/mesures_ingestion.json`, écrit à chaque exécution de `ingest.py`, sur la machine
 de l'équipe (*préciser CPU/GPU*). Sur une machine de test à 2 cœurs CPU, l'extraction
 et l'OCR seuls ont pris environ 7 minutes, sans les embeddings.
