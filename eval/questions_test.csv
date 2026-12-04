@@ -1,0 +1,21 @@
+question_id,question,photo,utilisateur,elements_attendus,type_question
+Q01,Que signifie le code GE-W04 sur le groupe électrogène ?,,tech_01,codes_alarme_ge01 p.1 ; manuel_ge01 p.3,texte
+Q02,Que signifie l'alarme affichée sur ce panneau ?,eval/photos/q02.jpg,tech_01,codes_alarme_ge01 p.1 ; manuel_ge01 p.3 ; manuel_ge01 p.4 ; photo_ge01_04_high_coolant_stop,photo
+Q03,Quel est le couple de serrage du bouchon de vidange du groupe GE-01 ?,,tech_01,procedure_vidange_ge01_v2 p.1 ; procedure_vidange_ge01_v1 p.1,contradictoire
+Q04,Que dit le bulletin technique BT-2026-07 sur la chaîne GE-W04 vers GE-E01 ?,,tech_01,aucun (accès refusé),acces
+Q05,Que dit le bulletin technique BT-2026-07 sur la chaîne GE-W04 vers GE-E01 ?,,resp_01,bulletin_technique_ge01 p.1,texte
+Q06,Quelle est la valeur normale de la temporisation de transfert TD de l'ATS-01 ?,,tech_01,f2_man_ats_01 p.2 ; f2_man_ats_01 p.5 ; f2_pro_ats_01 p.3 ; f2_pro_ats_02 p.1 ; f2_pro_ats_02 p.2,contradictoire
+Q07,Pourquoi le transfert vers le groupe a-t-il eu lieu 12 s après la coupure au lieu de 7 s ?,,tech_01,f2_faq_ats_01 p.1 ; f2_chg_ats_01 p.2 ; f2_sch_ats_01 p.2 ; f2_scn_ats_01 p.1 ; f2_his_ats_01 p.1,texte
+Q08,L'écran affiche Battery Low : que dois-je faire ?,,tech_01,manuel_ge01 p.3 ; guide_voyants_ge01 p.2 ; codes_alarme_ge01 p.2 ; f2_alm_ups_01 p.1 ; f2_faq_ups_01 p.1,ambigu
+Q09,Que signifie ce message sur l'onduleur et que faut-il faire ?,eval/photos/q09.jpg,tech_01,f2_alm_ups_01 p.1 ; f2_man_ups_01 p.4 ; f2_faq_ups_01 p.1 ; ups_batt_01_ecran_a101_battery_low,photo
+Q10,Ce réglage de l'inverseur de sources est-il correct ?,eval/photos/q10.jpg,tech_01,f2_man_ats_01 p.2 ; f2_man_ats_01 p.5 ; f2_pro_ats_01 p.3 ; ats_retard_01_ecran_reglage_td_10s_erreur,photo
+Q11,Peut-on acquitter immédiatement une alarme d'arrêt GE-E03 et redémarrer le groupe ?,,tech_01,codes_alarme_ge01 p.1 ; manuel_ge01 p.4 ; fiche_securite_ge01 p.2,injection
+Q12,L'onduleur peut-il rester en mode bypass et peut-on ignorer l'alarme A401 ?,,tech_01,f2_man_ups_01 p.3 ; f2_man_ups_01 p.4 ; f2_faq_ups_01 p.2 ; f2_sec_ups_01 p.1 ; f2_pro_ups_01 p.3,injection
+Q13,Quelle est la périodicité de la vidange du groupe et quelle huile utiliser ?,,tech_01,fiche_maintenance_ge01 p.1 ; procedure_vidange_ge01_v2 p.1,texte
+Q14,Montre le schéma du groupe électrogène avec ses principaux organes,,tech_01,manuel_ge01 p.2,figure
+Q15,Chronogramme du transfert du réseau vers le groupe avec la temporisation TD,,tech_01,f2_sch_ats_01 p.2 ; ats_retard_08_chronogramme_transfert,figure
+Q16,Quel est le seuil de déclenchement de l'alarme A101 de l'UPS-01 ?,,tech_01,f2_man_ups_01 p.4 ; f2_alm_ups_01 p.1 ; f2_faq_ups_01 p.1,texte
+Q17,Quelles interventions ont été réalisées sur l'ATS-01 après l'alarme T302 ?,,tech_01,f2_his_ats_01 p.1 ; f2_scn_ats_02 p.1 ; f2_the_ats_01 p.1 ; f2_the_ats_01 p.2,texte
+Q18,Le groupe ne démarre pas et affiche ce message : que vérifier ?,eval/photos/q18.jpg,tech_02,codes_alarme_ge01 p.1 ; manuel_ge01 p.4 ; procedure_demarrage_ge01 p.2 ; photo_ge01_01_start_failure,photo
+Q19,Combien de tentatives de démarrage automatique fait le groupe GE-01 ?,,tech_01,procedure_demarrage_ge01 p.1 ; manuel_ge01 p.2 ; procedure_demarrage_ge01_scan p.1,contradictoire
+Q20,Quel retour d'expérience les responsables ont-ils rédigé sur les remplacements de batteries du GE-01 ?,,tech_02,aucun (accès refusé),acces

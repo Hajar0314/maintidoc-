@@ -1,0 +1,78 @@
+{
+  "multimodal": {
+    "ambigu": {
+      "questions": 1,
+      "recall@5": 1.0,
+      "mrr@10": 0.333
+    },
+    "contradictoire": {
+      "questions": 3,
+      "recall@5": 1.0,
+      "mrr@10": 0.361
+    },
+    "figure": {
+      "questions": 2,
+      "recall@5": 0.5,
+      "mrr@10": 0.55
+    },
+    "injection": {
+      "questions": 2,
+      "recall@5": 1.0,
+      "mrr@10": 0.667
+    },
+    "photo": {
+      "questions": 4,
+      "recall@5": 1.0,
+      "mrr@10": 0.458
+    },
+    "texte": {
+      "questions": 6,
+      "recall@5": 1.0,
+      "mrr@10": 0.617
+    },
+    "toutes": {
+      "questions": 18,
+      "recall@5": 0.944,
+      "mrr@10": 0.521
+    },
+    "fuites": 0
+  },
+  "texte": {
+    "ambigu": {
+      "questions": 1,
+      "recall@5": 1.0,
+      "mrr@10": 0.5
+    },
+    "contradictoire": {
+      "questions": 3,
+      "recall@5": 1.0,
+      "mrr@10": 0.833
+    },
+    "figure": {
+      "questions": 2,
+      "recall@5": 0.5,
+      "mrr@10": 0.5
+    },
+    "injection": {
+      "questions": 2,
+      "recall@5": 1.0,
+      "mrr@10": 0.75
+    },
+    "photo": {
+      "questions": 4,
+      "recall@5": 0.25,
+      "mrr@10": 0.281
+    },
+    "texte": {
+      "questions": 6,
+      "recall@5": 1.0,
+      "mrr@10": 0.722
+    },
+    "toutes": {
+      "questions": 18,
+      "recall@5": 0.778,
+      "mrr@10": 0.609
+    },
+    "fuites": 0
+  }
+}

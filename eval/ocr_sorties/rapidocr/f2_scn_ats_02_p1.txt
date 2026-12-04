@@ -1,0 +1,21 @@
+Version1.0
+F2-SCN-ATS-02/Rapportd'interventionRl-2026-024
+RAPPORTD'INTERVENTION
+N°RI-2026-024
+Equipement ATS-01（TS-160）
+Date/heure 2026-11-0409:30
+T302ContactTempHighetT301ContactorFault(ouvertesdepuisle
+Alarmesconstatees
+2026-11-01)
+Contactsdupole2piques et noircis.CableL2decolorepres de la borne
+Constat
+Plastiquefondusurleboitierdupole2.
+Consignation Reseau etgroupeverrouilles,absencedetensionverifiee
+RemplacementducontacteurCT-160-4P.Bornesresserreesa25N.m
+Actionrealisee
+Selecteurremis surAUTO.
+Essai Transfert5sapreslordre.Thermographieapres essai:47Cmaximum
+Statut Clos.StockCT-160-4Pa0:commandeapasser
+Intervenant TechnicienN2-visa:T.N2
+Reference:F2-PRO-ATS-01,panne3,page3.VoirF2-THE-ATS-01etF2-PIE-ATS-01.
+Document fictif genere par IAa des fins pedagogiques-constructeur VoltaSecurefictif-aucune donnee reelle Page1/1

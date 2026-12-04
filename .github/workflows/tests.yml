@@ -1,0 +1,13 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Les tests utilisent les encodeurs factices : torch et les modèles ne sont pas nécessaires
+      - run: pip install pymupdf==2.2 pillow==13.0.0 numpy==2.5.3 qdrant-client==1.20.0 fastapi==0.165.0 httpx==0.29.0 python-multipart==0.0.32 PyYAML==6.0.3 pytest==9.1.1
+      - run: pytest -q tests

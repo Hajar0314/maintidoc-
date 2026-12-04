@@ -1,0 +1,14 @@
+F2-SCN-UPS-02 | Bon de test d'autonomie BT-2026-03 Version 1.0
+
+BON DE TEST D'AUTONOMIE ANNUEL
+
+N° BT-2026-03
+
+Autonomie mesurée
+NON CONFORME - alarme A601 Battery Test Failed
+Remplacement de la chaîne de batteries
+Technicien N2 - visa : T.N2
+
+Référence : F2-MAN-UPS-01, Tableau 4, page 5 (test annuel).
+
+Document fictif genere par IA a des fins pedagogiques - constructeur VoltaSecure fictif - aucune donnee reelle Page 1/1

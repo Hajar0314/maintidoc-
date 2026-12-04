@@ -1,0 +1,20 @@
+F2-SCN-ATS-01/Rapportd'interventionRl-2026-021
+Version1.0
+RAPPORTD'INTERVENTION
+N°RI-2026-021
+Equipement ATS-01(TS-160)
+Date/heure 2026-10-2614:30
+Alarmeconstatee T201TransferDelayOut of Range
+Constat Coupurereseaua14:00:00,ordrededemarragea14:00:02,transferta
+14:00:12.TDlu:10s(maximum5s).
+Cause
+ParametreTDmodifielorsd'unemisea jour(10 sau lieu de5s).
+Actionrealisee
+TD remisa5s(menuParameters).Essai detransfert:5s apresI'ordre
+Autresparametres
+Mainsfaildelay2s,Retransfer120s,Cooldown180s:conformes
+Statut Clos
+Intervenant TechnicienN2-visa:T.N2
+Reference:F2-PRO-ATS-01,panne2,page3.VoiraussiF2-HIS-ATS-01.
+Document fictif genere parIAa des fins pedagogiquesconstructeur VoltaSecure fictif-aucune donnee reelle
+Page1/1

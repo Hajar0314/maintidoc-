@@ -1,0 +1,18 @@
+F2-SCN-UPS-02Bondetestd'autonomieBT-2026-03
+Version1.0
+BONDETESTD'AUTONOMIEANNUEL
+N°BT-2026-03
+Equipement UPS-01（VS-40T）
+Date du test 2026-10-27
+Chargedetest 80%(288kW)
+Temperaturedulocal 24,0 ℃
+TensionbusDCavanttest 384 V
+TensionbusDCenfindetest 338 V
+Autonomiemesuree 8min20s
+Exigence Minimum10min
+Resultat
+NONCONFORME-alarmeA601BatteryTestFailed
+Recommandation Remplacement dela chaine debatteries
+Intervenant TechnicienN2-visa:T.N2
+Reference:F2-MAN-UPS-01,Tableau4,page5(testannuel)
+Page1/1

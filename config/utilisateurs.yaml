@@ -1,0 +1,17 @@
+# Utilisateurs fictifs du prototype MaintiDoc (aucune donnée réelle).
+# Les groupes correspondent à la colonne groupe_acces de corpus/inventaire.csv.
+# Un utilisateur voit un élément si au moins un de ses groupes figure dans groupes_acces.
+
+utilisateurs:
+  tech_01:
+    nom: Technicien fictif 1
+    role: technicien
+    groupes: [techniciens_energie]
+  tech_02:
+    nom: Technicien fictif 2
+    role: technicien
+    groupes: [techniciens_energie]
+  resp_01:
+    nom: Responsable fictif
+    role: responsable
+    groupes: [responsables]

@@ -1,0 +1,30 @@
+# Secrets : jamais dans le dépôt
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Données générées par l'ingestion et l'indexation (reconstruites par scripts/ingest.py)
+data/
+eval/resultats/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Modèles téléchargés
+models/
+.cache/
+
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

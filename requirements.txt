@@ -1,0 +1,34 @@
+# MaintiDoc, livrable 2 : versions figées (Python 3.11 à 3.13)
+# Les versions de torch, sentence-transformers et open-clip-torch sont à confirmer
+# sur votre machine : elles n'ont pas pu être installées dans l'environnement de rédaction.
+
+# Extraction et OCR
+pymupdf==2.2
+pytesseract==0.3.13          # nécessite le binaire Tesseract 5 + langues fra et eng
+rapidocr-onnxruntime==1.2.3
+onnxruntime==1.29.0
+pillow==13.0.0
+numpy==2.5.3
+
+# Embeddings
+torch==2.15.0
+sentence-transformers==6.3.0  # BGE-M3 et CLIP multilingue (mclip)
+open-clip-torch==4.2.2        # encodeur openclip (benchmark)
+
+# Base vectorielle, stockage
+qdrant-client==1.20.0
+psycopg[binary]==3.3.9
+minio==7.2.20
+
+# API et interface
+fastapi==0.165.0
+uvicorn==0.54.0
+python-multipart==0.0.32
+httpx==0.29.0
+streamlit==1.68.0
+
+# Configuration et tests
+psutil==7.2.2
+PyYAML==6.0.3
+python-dotenv==1.2.3
+pytest==9.1.1

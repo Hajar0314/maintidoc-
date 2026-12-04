@@ -1,0 +1,23 @@
+F2-SCN-UPS-01 | Rapport d'intervention RI-2026-014 Version 1.0
+
+rm Airman een
+
+RAPPORT D'INTERVENTION
+
+N° RI-2026-014
+
+Alarme constatée A101 Battery Low
+
+Enr Autonomie 8 min. Bus DC 338 V. Bloc n°17 : 10,9 V. Bornes du bloc n°22
+corrodées (dépôt blanc).
+
+Remplacement partiel ? Non, chaîne de plus de 3 ans
+
+a CS Ouvert, en attente de livraison des batteries
+
+Référence : F2-PRO-UPS-01, panne 1, page 2. Voir aussi F2-HIS-UPS-01.
+
+Nettoyage des bornes bloc n°22. Commande de la chaîne complète de 32
+blocs (installée 2019-05).
+
+Document fictif genere par lA a des fins pedagogiques constructeur VoltaSecure fictif - aucune donnee reelle Page 1/1

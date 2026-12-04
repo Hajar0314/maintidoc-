@@ -1,0 +1,40 @@
+Document synthetique a usage pedagogique - projet MaintiDoc (EMSI 2026) - ne pas utiliser sur un equipement reel
+
+Procédure de vidange - Groupe électrogène GE-01
+
+Document procedure vidange _ge01_v1 (scan) | v1 (2023-09) | 1 page | Langue : français
+Groupes d'accès : techniciens_energie ; responsables - Document papier scanné. Valeurs fictives.
+
+1. Paramètres de la vidange
+
+Paramètre
+
+intervalle de vidange
+Couple de serrage du bouchon 60 oc cy oe eee
+Serrage du filtre a huile
+Température moteur a la vidange
+Pression d'huile minimale au ralenti Ober eo eee
+
+2. Opérations
+
+* Faire tourner le groupe 5 minutes pour chauffer l'huile.
+
+* Arrêter le groupe, placer un bac sous le bouchon et vidanger.
+
++ Remplacer le filtre à huile ; serrer à la main + 1 tour.
+
+* Remettre le bouchon, serrer à 60 N-m, verser 15 L d'huile 10W-40.
+* Redémarrer et vérifier la pression : au moins 2,0 bar.
+
++ L'opération peut être réalisée par un seul technicien.
+
+3. Remarque
+
+Pas de ticket nécessaire pour une vidange de routine.
+Noter la date dans le cahier de bord du local.
+
+Rédigé : maintenance - Révision O1 - septembre 2023
+
+vu 09/23 A.B.
+
+procedure vidange_ge01 v1| Procedure de vidange GE-01 (scan) | v1 (2023-09) Page 1

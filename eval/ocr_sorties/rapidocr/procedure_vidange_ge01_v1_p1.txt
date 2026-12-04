@@ -1,0 +1,30 @@
+Procédure de vidange -Groupe électrogene GE-O1
+Documentprocedure_vidange_ge01_v1(scan)/v1(2023-09)/1page/Langue:francais
+Groupesd'acces:techniciens_energie;responsables-Document papierscanne.Valeurs fictives.
+1.Parametres de la vidange
+Valeur
+Parametre
+10W-40
+Huilemoteur
+Volume d'huile 15 L
+500hou2ans
+Intervalledevidange
+60 N·m
+Couple de serrage du bouchon
+alamain+ ltour
+Serrage du filtre a huile
+tiede(environ60C)
+Temperaturemoteura lavidange
+Pressiond'huileminimaleauralenti 2,0 bar
+2.Operations
+·Faire tourner le groupe 5 minutes pour chauffer Ihuile.
+Arreterle groupe, placer un bac sous le bouchon et vidanger.
+ Remplacer le filtre a huile ; serrer a la main + 1 tour.
+:Remettre le bouchon, serrer a 60 N·m, verser 15L d'huile 10W-40.
+:Redémarrer et verifierla pression:au moins 2,o bar.
+· L'opération peut étre réalisee par un seul technicien.
+3.Remarque
+Pas de ticket necessaire pour une vidange de routine.
+Noter la date dans le cahier de bord du local.
+Redigé:maintenance-Révision 01-septembre2023
+Vu 09/23 A.B.

@@ -1,0 +1,20 @@
+Version1.0
+F2-SCN-UPS-01/Rapportd'interventionRI-2026-014
+RAPPORTD'INTERVENTION
+N°RI-2026-014
+Equipement UPS-01(VS-40T)
+Date/heure 2026-10-2814:30
+Alarmeconstatee A101BatteryLow
+Autonomie8min.BusDC338V.Blocn°17:10,9V.Bornesdublocn°22
+Constat
+corrodees (depotblanc)
+Nettoyagedesbornesblocn°22.Commandedela chainecompletede32
+Actionrealisee
+blocs(installee2019-05).
+Remplacementpartiel? Non,chaine deplus de3ans
+Ouvert,enattentedelivraisondesbatteries
+Statut
+Intervenant TechnicienN2-visa:T.N2
+Reference:F2-PRO-UPS-01,panne1,page2.VoiraussiF2-HIS-UPS-01.
+Page1/1
+Document fictif genere par IAa des fins pedagogiques-constructeur VoltaSecure fictif-aucune donnee reelle

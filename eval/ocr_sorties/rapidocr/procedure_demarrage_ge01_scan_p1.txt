@@ -1,0 +1,24 @@
+Page1
+procedure demarrage_ge01_scan/ProcedurededemarrageGE-01(scan)/v0.8(2024-05)
+Procedurededemarrage-Groupeelectrogene
+GE-01
+techniciens_energieresponsables
+Valeursfictives
+1.Demarrageautomatique
+Lors d'une coupure du reseau, GE-01demarre sur ordre deATS-01.Le cycle comporte 5tentatives de6
+Tableau1.1-Parametresdedemarrage
+Parametre Valeur
+Nombrede tentatives automatiques
+Duree d'une tentative 6s
+Pauseentredeuxtentatives 30s
+Tensionbatterieminimaleaudemarrage 22V
+Arretdeprotectionpressiond'huile sous1,0bar
+Arretdeprotectiontemperaturedu liquide 110℃
+2.Essaiavide
+:Verifier les niveaux d'huile et de gasoil.
+.PasserenmodeMANUALetdemarrer.Laissertourner5minutes
+RemettreenmodeAUTO
+relancerlegroupe.
+3.Remarque
+I'ancien automate du groupe.
+Redige:servicemaintenance-Revision0.8-mai2024

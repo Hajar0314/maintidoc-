@@ -1,0 +1,21 @@
+question_id,question,elements_attendus
+F01,schéma du groupe électrogène avec cuve moteur alternateur et radiateur,manuel_ge01 p.2
+F02,écran du groupe électrogène affichant un échec de démarrage,photo_ge01_01_start_failure
+F03,écran indiquant une pression d'huile basse,photo_ge01_02_low_oil_pressure
+F04,panneau du groupe avec alarme de température du liquide de refroidissement,photo_ge01_03_high_coolant_warn ; photo_ge01_04_high_coolant_stop
+F05,batterie de démarrage avec des bornes corrodées,photo_ge01_24_batterie_corrodee
+F06,batterie gonflée,photo_ge01_25_batterie_gonflee ; ups_batt_05_bloc_gonfle
+F07,flaque de gasoil sous le groupe électrogène,photo_ge01_27_flaque_gasoil
+F08,radiateur encrassé,photo_ge01_21_radiateur_encrasse
+F09,jauge d'huile avec un niveau bas,photo_ge01_19_jauge_huile_bas
+F10,plaque signalétique de l'onduleur,ups_gen_01_plaque_signaletique
+F11,ventilateur d'onduleur couvert de poussière,ups_vent_03_ventilateur_poussiere
+F12,multiprise surchargée,ups_surch_04_multiprise_surchargee
+F13,baie de serveurs trop chargée,ups_surch_05_baie_serveurs_trop_chargee
+F14,mesure au multimètre d'un bloc batterie,ups_batt_07_mesure_multimetre_bloc_10v9
+F15,contacts de l'inverseur de sources brûlés en gros plan,ats_contact_02_contacts_brules_gros_plan
+F16,image thermique d'un contacteur qui chauffe,ats_contact_06_image_thermique_synthetique
+F17,boîtier en plastique fondu,ats_contact_07_boitier_plastique_fondu
+F18,câble de démarrage du groupe débranché,ats_nobascule_07_cable_demarrage_groupe_debranche
+F19,chronogramme du transfert entre réseau et groupe,ats_retard_08_chronogramme_transfert ; f2_sch_ats_01 p.2
+F20,schéma de principe réseau inverseur onduleur et groupe,ats_retard_07_schema_principe_ups_ats_groupe ; f2_sch_ats_01 p.1

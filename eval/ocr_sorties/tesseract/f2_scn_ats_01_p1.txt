@@ -1,0 +1,20 @@
+F2-SCN-ATS-01 | Rapport d'intervention RI-2026-021 Version 1.0
+
+RAPPORT D'INTERVENTION
+
+N° RI-2026-021
+
+Coupure réseau à 14:00:00, ordre de démarrage à 14:00:02, transfert à
+14:00:12. TD lu : 10 s (maximum 5 s).
+
+Paramètre TD modifié lors d'une mise à jour (10 s au lieu de 5 Ss).
+
+TD remis à 5 s (menu Parameters). Essai de transfert : 5 s après l'ordre.
+
+Mains fail delay 2 s, Retransfer 120 s, Cooldown 180 s : conformes
+
+Technicien N2 - visa : T.N2
+
+Référence : F2-PRO-ATS-01, panne 2, page 3. Voir aussi F2-HIS-ATS-01.
+
+Document fictif genere par IA a des fins pedagogiques - constructeur VoltaSecure fictif - aucune donnee reelle Page 1/1

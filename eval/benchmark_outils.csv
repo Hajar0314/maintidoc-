@@ -1,0 +1,5 @@
+composant,option,qualite,temps,memoire,licence,conditions,decision
+OCR,tesseract,non mesurée : ajouter des transcriptions dans eval/ocr_reference/,82.5 s pour 6 pages (13.7 s/page) + 1.8 s de chargement,210 Mo (pic du processus),Apache 2.0,"6 pages pdf_scanne, 300 dpi, CPU",à décider
+OCR,rapidocr,non mesurée : ajouter des transcriptions dans eval/ocr_reference/,103.4 s pour 6 pages (17.2 s/page) + 2.8 s de chargement,1673 Mo (pic du processus),Apache 2.0,"6 pages pdf_scanne, 300 dpi, CPU",à décider
+Encodeur texte-image,mclip,7 images attendues dans le top 5 sur 20 questions,140 s pour 810 images ; 37 ms par question ; chargement 29 s,1209 Mo (pic du processus),Apache 2.0 (encodeur texte) ; MIT (CLIP ViT-B/32),"810 images du corpus, 20 questions FR, cpu",à décider
+Encodeur texte-image,openclip,9 images attendues dans le top 5 sur 20 questions,112 s pour 810 images ; 339 ms par question ; chargement 82 s,1527 Mo (pic du processus),"MIT (open_clip, poids LAION)","810 images du corpus, 20 questions FR, cpu",à décider
